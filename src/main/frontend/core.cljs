@@ -39,15 +39,10 @@
   []
   (js/console.log
    "
-    Welcome to Logseq!
-    If you encounter any problem, feel free to file an issue on GitHub (https://github.com/logseq/logseq)
-    or join our forum (https://discuss.logseq.com).
-    .____
-    |    |    ____   ____  ______ ____  ______
-    |    |   /  _ \\ / ___\\/  ___// __ \\/ ____/
-    |    |__(  <_> ) /_/  >___ \\\\  ___< <_|  |
-    |_______ \\____/\\___  /____  >\\___  >__   |
-            \\/    /_____/     \\/     \\/   |__|
+    Welcome to MemoryAI!
+    If you encounter any problem, feel free to contact support.
+
+    MemoryAI - Your Privacy-First Knowledge Management Platform
      "))
 
 (defonce root (rdc/createRoot (.getElementById js/document "root")))

@@ -3,15 +3,15 @@ const fs = require('fs')
 
 module.exports = {
   packagerConfig: {
-    name: 'Logseq',
-    icon: './icons/logseq_big_sur.icns',
+    name: 'MemoryAI',
+    icon: './icons/memoryai_big_sur.icns',
     buildVersion: "87",
-    appBundleId: "com.logseq.logseq",
+    appBundleId: "com.memoryai.memoryai",
     protocols: [
       {
-        "protocol": "logseq",
-        "name": "logseq",
-        "schemes": "logseq"
+        "protocol": "memoryai",
+        "name": "memoryai",
+        "schemes": "memoryai"
       }
     ],
     osxSign: {
@@ -32,8 +32,8 @@ module.exports = {
     {
       'name': '@electron-forge/maker-squirrel',
       'config': {
-        'name': 'Logseq',
-        'setupIcon': './icons/logseq.ico',
+        'name': 'MemoryAI',
+        'setupIcon': './icons/memoryai.ico',
         'loadingGif': './icons/installing.gif',
         'certificateFile': process.env.CODE_SIGN_CERTIFICATE_FILE,
         'certificatePassword': process.env.CODE_SIGN_CERTIFICATE_PASSWORD,
@@ -43,11 +43,11 @@ module.exports = {
     {
       'name': '@electron-forge/maker-wix',
       'config': {
-        name: 'Logseq',
-        icon: path.join(__dirname, './icons/logseq.ico'),
+        name: 'MemoryAI',
+        icon: path.join(__dirname, './icons/memoryai.ico'),
         language: 1033,
-        manufacturer: 'Logseq',
-        appUserModelId: 'com.logseq.logseq',
+        manufacturer: 'MemoryAI',
+        appUserModelId: 'com.memoryai.memoryai',
         upgradeCode: "3778eb84-a0ce-4109-9120-5d4315e0d7de",
         ui: {
           enabled: false,
@@ -75,8 +75,8 @@ module.exports = {
       name: '@electron-forge/maker-dmg',
       config: {
         format: 'ULFO',
-        icon: './icons/logseq_big_sur.icns',
-        name: 'Logseq'
+        icon: './icons/memoryai_big_sur.icns',
+        name: 'MemoryAI'
       }
     },
     {
@@ -88,7 +88,7 @@ module.exports = {
       name: 'electron-forge-maker-appimage',
       platforms: ['linux'],
       config: {
-        mimeType: ["x-scheme-handler/logseq"]
+        mimeType: ["x-scheme-handler/memoryai"]
       }
     }
   ],
@@ -98,8 +98,8 @@ module.exports = {
       name: '@electron-forge/publisher-github',
       config: {
         repository: {
-          owner: 'logseq',
-          name: 'logseq'
+          owner: 'memoryai',
+          name: 'memoryai'
         },
         prerelease: true
       }

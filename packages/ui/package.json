@@ -1,13 +1,13 @@
 {
   "name": "ui",
   "version": "0.0.1",
-  "description": "UI components for Logseq.",
-  "author": "Logseq",
+  "description": "UI components for MemoryAI.",
+  "author": "MemoryAI",
   "scripts": {
     "watch:ui:examples": "parcel serve ./examples/index.html",
     "build:ui:only": "parcel build --target ui",
     "build:silkhq:only": "parcel build --target silkhq",
-    "build:ui": "rm -rf .parcel-cache && yarn build:ui:only && yarn build:silkhq:only",
+  "build:ui": "rimraf .parcel-cache && yarn build:ui:only && yarn build:silkhq:only",
     "watch:storybook": "storybook dev -p 6006",
     "postinstall": "yarn build:ui"
   },
@@ -78,6 +78,8 @@
     "string-width": "4.2.0",
     "strip-ansi": "^6",
     "style-loader": "3.3.1"
+    ,
+    "rimraf": "^5.0.0"
   },
   "alias": {
     "react": {

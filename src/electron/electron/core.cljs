@@ -166,8 +166,8 @@
 
 (defn- set-app-menu! []
   (let [about-fn (fn []
-                   (.showMessageBox dialog (clj->js {:title "Logseq"
-                                                     :icon (node-path/join js/__dirname "icons/logseq.png")
+                   (.showMessageBox dialog (clj->js {:title "MemoryAI"
+                                                     :icon (node-path/join js/__dirname "icons/memoryai.png")
                                                      :message (str "Version " updater/electron-version)})))
         template (if mac?
                    [{:label (.-name app)
@@ -207,12 +207,12 @@
                        (if mac?
                          {:role "help"
                           :submenu [{:label "Official Documentation"
-                                     :click #(.openExternal shell "https://docs.logseq.com/")}]}
-                         {:role "help"
+                                     :click #(.openExternal shell "https://patternautomation.io/memory-ai")}]}
+                        {:role "help"
                           :submenu [{:label "Official Documentation"
-                                     :click #(.openExternal shell "https://docs.logseq.com/")}
+                                     :click #(.openExternal shell "https://patternautomation.io/memory-ai")}
                                     {:role "about"
-                                     :label "About Logseq"
+                                     :label "About MemoryAI"
                                      :click about-fn}]}))
         ;; Enable Cmd/Ctrl+= Zoom In
         template (conj template
@@ -240,7 +240,7 @@
   [^js app']
   (.on app' "ready"
        (fn []
-         (logger/info (str "Logseq App(" (.getVersion app') ") Starting... "))
+         (logger/info (str "MemoryAI App(" (.getVersion app') ") Starting... "))
 
          ;; Add React developer tool
          (when-let [^js devtoolsInstaller (and dev? (js/require "electron-devtools-installer"))]

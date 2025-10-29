@@ -1,70 +1,46 @@
 <!-- logo -->
 <p align="center">
-    <a href="https://logseq.com" alt="Logseq Logo">
-    <img src="https://user-images.githubusercontent.com/25513724/220608753-f33db466-af72-4611-b603-411440c15ed0.png?sanatize=true" height="173"/></a>
+    <a href="https://patternautomation.io/memory-ai" alt="MemoryAI Logo">
+    <img src="./static/img/logo.png" height="173"/></a>
 </p>
 
-<h1 align="center"> Logseq </h1>
+<h1 align="center"> MemoryAI </h1>
 
 <h4 align="center">
     A privacy-first, open-source platform for knowledge management and collaboration
 </h4>
 
 <div align="center">
-    <a href="https://logseq.com">Home Page</a> |
-    <a href="https://blog.logseq.com/">Blog</a> |
-    <a href="https://docs.logseq.com/">Documentation</a> |
-    <a href="https://trello.com/b/8txSM12G/roadmap">Roadmap</a>
+    <a href="https://patternautomation.io/memory-ai">Home Page</a> |
+    <a href="https://patternautomation.io/memory-ai">Documentation</a> |
+    <a href="https://patternautomation.io/memory-ai">Support</a>
 </div>
 <br></br>
 
 <p align="center">
-    <a href="https://github.com/logseq/logseq/releases/latest/">
-        <img src="https://img.shields.io/badge/Download_Logseq-100000?style=for-the-badge&logo=flatpak&logoColor=white&labelColor=002b36&color=85c8c8"
-            alt="Download Logseq"/></a>
-</p>
-
-<!-- social badges -->
-<p align="center">
-    <a href="https://discuss.logseq.com">
-        <img src="https://img.shields.io/badge/forum-Logseq-blue.svg?&color=%2385c8c8&logo=discourse&style=for-the-badge"
-            alt="forum"></a>
-    <a href="https://discord.gg/KpN4eHY">
-        <img src="https://img.shields.io/discord/725182569297215569?color=%2385c8c8&label=Discord&logo=discord&style=for-the-badge"
-            alt="chat on Discord"></a>
-    <a href="https://twitter.com/intent/follow?screen_name=logseq">
-        <img src="https://img.shields.io/badge/twitter-%40logseq-blue.svg?&color=%2385c8c8&logo=twitter&style=for-the-badge"
-            alt="follow on Twitter"></a>
+    <a href="https://patternautomation.io/memory-ai">
+        <img src="https://img.shields.io/badge/Download_MemoryAI-100000?style=for-the-badge&logo=brain&logoColor=white&labelColor=1e293b&color=7c3aed"
+            alt="Download MemoryAI"/></a>
 </p>
 
 <!-- dev badges -->
 <p align="center">
-    <a href="https://github.com/logseq/logseq/graphs/contributors" alt="Contributors">
-        <img src="https://img.shields.io/github/contributors/logseq/logseq?color=%2385c8c8&style=for-the-badge"/></a>
-    <a href="#-backers" alt="Backers on Open Collective">
-        <img src="https://img.shields.io/opencollective/backers/logseq?color=%2385c8c8&style=for-the-badge"/></a>
-    <a href="#-sponsors" alt="Sponsors on Open Collective">
-        <img src="https://img.shields.io/opencollective/sponsors/logseq?color=%2385c8c8&style=for-the-badge"/></a>
-    <a href="https://github.com/logseq/logseq/blob/master/LICENSE.md" alt="Activity">
-        <img src="https://img.shields.io/github/license/logseq/logseq?color=%2385c8c8&style=for-the-badge"/></a>
-    <a href="https://github.com/logseq/logseq/releases">
-        <img src="https://img.shields.io/github/v/release/logseq/logseq?color=%2385c8c8&style=for-the-badge"
+    <a href="https://github.com/memoryai/memoryai/blob/master/LICENSE.md" alt="License">
+        <img src="https://img.shields.io/github/license/memoryai/memoryai?color=%237c3aed&style=for-the-badge"/></a>
+    <a href="https://github.com/memoryai/memoryai/releases">
+        <img src="https://img.shields.io/github/v/release/memoryai/memoryai?color=%237c3aed&style=for-the-badge"
             alt="latest release version"></a>
 </p>
 
 ## Table of Contents
 
-  * [<g-emoji class="g-emoji" alias="database" fallback-src="https://github.githubassets.com/images/icons/emoji/unicode/1f680.png">🚀</g-emoji> Database Version](#-database-version)
-  * [<g-emoji class="g-emoji" alias="thinking" fallback-src="https://github.githubassets.com/images/icons/emoji/unicode/1f914.png">🤔</g-emoji> Why Logseq?](#-why-logseq)
-  * [<g-emoji class="g-emoji" alias="eyes" fallback-src="https://github.githubassets.com/images/icons/emoji/unicode/1f440.png">👀</g-emoji> How can I use it?](#-how-can-i-use-it)
-  * [<g-emoji class="g-emoji" alias="books" fallback-src="https://github.githubassets.com/images/icons/emoji/unicode/1f4da.png">📚</g-emoji> Learn more](#-learn-more)
-  * [🫶 Support Logseq Development](#-support-logseq-development)
-  * [<g-emoji class="g-emoji" alias="bulb" fallback-src="https://github.githubassets.com/images/icons/emoji/unicode/1f4a1.png">💡</g-emoji> Feature requests](#-feature-requests)
-  * [<g-emoji class="g-emoji" alias="electric_plug" fallback-src="https://github.githubassets.com/images/icons/emoji/unicode/1f50c.png">🔌</g-emoji> Plugin API](#-plugin-api)
-  * [<g-emoji class="g-emoji" alias="star2" fallback-src="https://github.githubassets.com/images/icons/emoji/unicode/1f31f.png">🌟</g-emoji> Contributing to Logseq](#-contributing-to-logseq)
-    * [<g-emoji class="g-emoji" alias="hammer_and_wrench" fallback-src="https://github.githubassets.com/images/icons/emoji/unicode/1f6e0.png">🛠️</g-emoji> Setting Up a Development Environment](#️-setting-up-a-development-environment)
-  * [<g-emoji class="g-emoji" alias="sparkles" fallback-src="https://github.githubassets.com/images/icons/emoji/unicode/2728.png">✨</g-emoji> Inspiration](#-inspiration)
-* [<g-emoji class="g-emoji" alias="pray" fallback-src="https://github.githubassets.com/images/icons/emoji/unicode/1f64f.png">🙏</g-emoji> Thank You](#-thank-you)
+  * [🧠 About MemoryAI](#-about-memoryai)
+  * [✨ Key Features](#-key-features)
+  * [👀 How to Use](#-how-to-use)
+  * [🛠️ Development](#️-development)
+  * [📚 Learn More](#-learn-more)
+  * [🤝 Contributing](#-contributing)
+  * [📄 License](#-license)
 
 ## 🚀 Database Version
 

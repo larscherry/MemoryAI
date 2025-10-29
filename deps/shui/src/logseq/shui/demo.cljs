@@ -257,7 +257,7 @@
                                               (.-checked (.-target e))))
                   :on-checked-change #(js/console.log "==>> on checked change:" %)} "abc")
 
-    [:h1.text-3xl.font-bold "Logseq UI"]
+    [:h1.text-3xl.font-bold "MemoryAI UI"]
     [:hr]
 
      ;; Button

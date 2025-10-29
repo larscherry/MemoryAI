@@ -16,27 +16,27 @@
                         [:div.flex-row.inline-flex.items-center
                          [:span.mr-1 (t :help/shortcuts)]
                          (ui/icon "command" {:style {:font-size 20}})]]]
-                      [(t :help/docs) "https://docs.logseq.com/"]
-                      [(t :help/start) "https://docs.logseq.com/#/page/tutorial"]
-                      ["FAQ" "https://docs.logseq.com/#/page/faq"]]}
+                      [(t :help/docs) "https://patternautomation.io/memory-ai"]
+                      [(t :help/start) "https://patternautomation.io/memory-ai"]
+                      ["FAQ" "https://patternautomation.io/memory-ai"]]}
 
           {:title (t :help/title-community)
-           :children [[(t :help/awesome-logseq) "https://github.com/logseq/awesome-logseq"]
-                      [(t :help/blog) "https://blog.logseq.com"]
-                      [discourse-with-icon "https://discuss.logseq.com"]]}
+           :children [[(t :help/awesome-logseq) "https://patternautomation.io/memory-ai"]
+                      [(t :help/blog) "https://patternautomation.io/memory-ai"]
+                      [discourse-with-icon "https://patternautomation.io/memory-ai"]]}
 
           {:title (t :help/title-development)
-           :children [[(t :help/roadmap) "https://trello.com/b/8txSM12G/roadmap"]
-                      [(t :help/bug) "https://github.com/logseq/logseq/issues/new?labels=from:in-app&template=bug_report.yaml"]
-                      [(t :help/feature) "https://discuss.logseq.com/c/feedback/feature-requests/"]
-                      [(t :help/changelog) "https://docs.logseq.com/#/page/changelog"]]}
+           :children [[(t :help/roadmap) "https://patternautomation.io/memory-ai"]
+                      [(t :help/bug) "https://patternautomation.io/memory-ai"]
+                      [(t :help/feature) "https://patternautomation.io/memory-ai"]
+                      [(t :help/changelog) "https://patternautomation.io/memory-ai"]]}
 
           {:title (t :help/title-about)
-           :children [[(t :help/about) "https://blog.logseq.com/about/"]]}
+           :children [[(t :help/about) "https://patternautomation.io/memory-ai"]]}
 
           {:title (t :help/title-terms)
-           :children [[(t :help/privacy) "https://blog.logseq.com/privacy-policy/"]
-                      [(t :help/terms) "https://blog.logseq.com/terms/"]]}]]
+           :children [[(t :help/privacy) "https://patternautomation.io/memory-ai"]
+                      [(t :help/terms) "https://patternautomation.io/memory-ai"]]}]]
 
 
 

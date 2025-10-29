@@ -50,11 +50,19 @@
                       :enableBlinkFeatures     'OverlayScrollbars'
                       :preload                 (node-path/join js/__dirname "js/preload.js")}}
 
+                     ;; Set window title
+                     true
+                     (assoc :title "MemoryAI")
+
                      (seq opts)
                      (merge opts)
 
                      linux?
-                     (assoc :icon (node-path/join js/__dirname "icons/logseq.png")))
+                     (assoc :icon (node-path/join js/__dirname "icons/logseq.png"))
+                     
+                     ;; Set window title for MemoryAI
+                     true
+                     (assoc :title "MemoryAI"))
          win       (BrowserWindow. (clj->js win-opts))]
      (.onBeforeSendHeaders (.. session -defaultSession -webRequest)
                            (clj->js {:urls (array "*://*.youtube.com/*")})
@@ -144,6 +152,7 @@
 (defn setup-window-listeners!
   [^js win]
   (when win
+    (.setTitle win "MemoryAI")  ;; Set window title
     (let [web-contents (. win -webContents)
           open-external!
           (fn [url]
@@ -197,7 +206,10 @@
       (doto web-contents
         (.on "will-navigate" will-navigate-handler)
         (.on "did-start-navigation" #(.send web-contents "persist-zoom-level" (.getZoomLevel web-contents)))
-        (.on "page-title-updated" #(.send web-contents "restore-zoom-level"))
+        (.on "page-title-updated" (fn [e t] 
+                                   (.preventDefault e)
+                                   (.setTitle win "MemoryAI")
+                                   (.send web-contents "restore-zoom-level")))
         (.setWindowOpenHandler window-open-handler))
 
       (doto win

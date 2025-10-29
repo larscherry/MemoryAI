@@ -717,10 +717,10 @@
 
      [:h1.text-2xl.font-bold.flex-col.sm:flex-row
       [:span.opacity-80 "Welcome to "]
-      [:span.pl-2.dark:text-white.text-gray-800 "Logseq Sync! 👋"]]
+      [:span.pl-2.dark:text-white.text-gray-800 "MemoryAI Sync! 👋"]]
 
      [:h2
-      "No more cloud storage worries. With Logseq's encrypted file syncing, "
+      "No more cloud storage worries. With MemoryAI's encrypted file syncing, "
       [:br]
       "you'll always have your notes backed up and available in real-time on any device."]
 
@@ -783,7 +783,7 @@
    [:div.cloud-tip.rounded-md.mt-6.py-4
     [:div.items-center.opacity-90.flex.justify-center
      [:span.pr-2.flex (ui/icon "bell-ringing" {:class "font-semibold"})]
-     [:strong "Logseq Sync is still in Beta and we're working on a Pro plan!"]]]
+     [:strong "MemoryAI Sync is still in Beta and we're working on a Pro plan!"]]]
 
     ;; [:ul.flex.py-6.px-4
     ;;  [:li.it

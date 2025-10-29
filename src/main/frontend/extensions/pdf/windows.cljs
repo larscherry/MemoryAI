@@ -91,7 +91,7 @@
                       theme-mode (:ui/theme @state/state)]
                   (set! (.-href base) js/location.href)
                   (.appendChild (.-head doc) base)
-                  (set! (.-title doc) (or (:filename pdf-current) "Logseq"))
+                  (set! (.-title doc) (or (:filename pdf-current) "MemoryAI"))
                   (set! (.-dataset doc-el) -theme (str theme-mode))
                   (set! (.-dataset doc-el) -color (or (some-> (state/sub :ui/radix-color) (name)) "logseq"))
                   (resolve-classes! doc)

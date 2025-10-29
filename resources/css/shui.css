@@ -13,17 +13,17 @@ html[data-theme=dark] {
   --accent: var(--rx-gray-12-hsl);
   --accent-foreground: var(--rx-gray-02-hsl);
   --primary-foreground: 0 0% 22%;
-  --background: 0 0% 11%;
-  --foreground: 0 0% 95%;
-  --card: 0 0% 11%;
+  --background: 222 47% 11%;
+  --foreground: 0 0% 96%;
+  --card: 215 28% 15%;
   --card-foreground: 0 0% 95%;
-  --secondary: 0 0% 20%;
+  --secondary: 215 28% 25%;
   --secondary-foreground: 0 0% 98%;
-  --border: 0 0% 16%;
-  --muted: 0 0% 15%;
-  --popover: 0 0% 7%;
+  --border: 215 28% 22%;
+  --muted: 215 28% 20%;
+  --popover: 215 28% 15%;
   --popover-foreground: 0 0 95%;
-  --input: 0 0% 25%;
+  --input: 215 28% 30%;
 }
 
 html {
@@ -126,10 +126,10 @@ html[data-theme=light] {
 }
 
 html[data-theme=dark] {
-  background-color: #161616;
+  background-color: #1f2937;
 
   &[data-color=logseq] {
-    @apply bg-[#002b36];
+    @apply bg-[#1f2937];
 
     .ui__modal-panel {
       @apply border-accent-01;
@@ -183,7 +183,7 @@ html[data-theme=dark] {
     }
 
     .rc-datepicker {
-      --accent: 200 97% 37%;
+      --accent: 262 83% 58%;
     }
 
     .cp__cmdk {
