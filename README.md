@@ -25,10 +25,10 @@
 
 <!-- dev badges -->
 <p align="center">
-    <a href="https://github.com/memoryai/memoryai/blob/master/LICENSE.md" alt="License">
-        <img src="https://img.shields.io/github/license/memoryai/memoryai?color=%237c3aed&style=for-the-badge"/></a>
-    <a href="https://github.com/memoryai/memoryai/releases">
-        <img src="https://img.shields.io/github/v/release/memoryai/memoryai?color=%237c3aed&style=for-the-badge"
+    <a href="https://github.com/larscherry/MemoryAI/blob/master/LICENSE.md" alt="License">
+        <img src="https://img.shields.io/github/license/larscherry/MemoryAI?color=%237c3aed&style=for-the-badge"/></a>
+    <a href="https://github.com/larscherry/MemoryAI/releases">
+        <img src="https://img.shields.io/github/v/release/larscherry/MemoryAI?color=%237c3aed&style=for-the-badge"
             alt="latest release version"></a>
 </p>
 
@@ -42,155 +42,162 @@
   * [🤝 Contributing](#-contributing)
   * [📄 License](#-license)
 
-## 🚀 Database Version
+## 🧠 About MemoryAI
 
-The Database version (DB version) of Logseq introduces DB graphs while maintaining support for file graphs. [See this page](https://github.com/logseq/docs/blob/master/db-version.md) to get an overview of the main features for DB graphs. If you are an existing user, [see changes with the DB version](https://github.com/logseq/docs/blob/master/db-version-changes.md). The DB version has its own new mobile app (on iOS, with Android coming soon)! To participate in the mobile app alpha, [please complete this brief form](https://forms.gle/nfefJv51jUuULbFB9). The DB version also has a new sync approach, RTC (Real Time Collaboration)! You can use it to sync graphs between multiple devices or collaborate with others. To participate in the RTC alpha, [please fill out this form](https://forms.gle/YSyF4WfKPSDuwyjH6).
+**MemoryAI** is a powerful **knowledge management** and **collaboration** platform designed with **privacy**, **longevity**, and **user control** at its core. Built for individuals and teams who value organized thinking and secure data management.
 
-The DB version is in beta status while the new mobile app and RTC is in alpha. This means that **data loss is possible** so we recommend [automated backups](https://github.com/logseq/docs/blob/master/db-version.md#automated-backup) or [regular SQLite DB backups](https://github.com/logseq/docs/blob/master/db-version.md#graph-export). When using DB graphs, we recommend you create a dedicated test graph and choose one project that’s not crucial for you. When using file graphs, **data corruption is possible** as some file content can be duplicated. We only recommend using it with file graphs if you make regular backups with git.
+MemoryAI offers a comprehensive suite of tools for **knowledge management**, **collaboration**, **PDF annotation**, and **task management** with support for multiple file formats, including **Markdown** and **Org-mode**.
 
-To get started with the DB version:
-* To try the latest web version, go to https://test.logseq.com/.
-* To try the latest desktop version, login to Github and go to https://github.com/logseq/logseq/actions/workflows/build-desktop-release.yml and click on the latest release. Scroll to the bottom and under the `Artifacts` section download the artifact for your operating system.
-* To report bugs, please file them at https://github.com/logseq/db-test/issues.
-* For feature or enhancement requests, please file them on Discord on the `#db-feedback` channel.
-* For discussion, see the `#db-chat` channel in Discord.
+The **Whiteboard** feature lets you organize your knowledge and ideas using a spatial **canvas** with **shapes**, **drawings**, **website embeds**, and **connectors**. You can **visually group** and **link** your **notes** and external media (such as **videos** and **images**), enabling visual thinkers to compose, remix, **annotate**, and connect content from their knowledge base.
 
-## 🤔 Why Logseq?
+Whether you're a student, researcher, developer, or professional, MemoryAI helps you capture, organize, and connect your ideas in a way that makes sense to you.
 
-[Logseq](https://logseq.com) is a **knowledge management** and **collaboration** platform. It focuses on **privacy**, **longevity**, and [**user control**](https://www.gnu.org/philosophy/free-sw.en.html). Logseq offers a range of **powerful tools** for **knowledge management**, **collaboration**, **PDF annotation**, and **task management** with support for multiple file formats, including **Markdown** and **Org-mode**, and **various features** for organizing and structuring your notes.
+## ✨ Key Features
 
-Logseq's **Whiteboard** feature lets you organize your knowledge and ideas using a spatial **canvas** with **shapes**, **drawings**, **website embeds**, and **connectors**. You can **visually group** and **link** your **notes** and external media (such as **videos** and **images**), enabling visual thinkers to compose, remix, **annotate**, and connect content from their knowledge base and emerging thoughts in a new way.
+- 🔒 **Privacy-First**: Your data stays yours - complete control over your information
+- 📝 **Flexible Note-Taking**: Support for **Markdown** and **Org-mode** formats
+- 🎨 **Visual Whiteboard**: Organize ideas using a spatial canvas with shapes, drawings, and connectors
+- 📄 **PDF Annotation**: Annotate and reference PDFs directly within your notes
+- ✅ **Task Management**: Built-in task tracking and project management capabilities
+- 🔗 **Bi-directional Linking**: Connect your thoughts and create a knowledge graph
+- 🎨 **Beautiful Purple Theme**: Modern, eye-friendly interface with deep purple accents
+- 🔌 **Plugin Ecosystem**: Extend functionality with community-created plugins
+- 📱 **Mobile Apps**: Access your knowledge on iOS and Android devices
+- 🔄 **Real-Time Collaboration**: Sync and collaborate across multiple devices
+- 📊 **Database & File Graphs**: Choose between database-backed or file-based storage
+- 🌐 **Open Source**: Fully transparent and community-driven development
 
-In addition to its core features, Logseq has a growing ecosystem of **plugins** and **themes** that enable a wide range of workflows and **customization** options. **Mobile apps** are also available, providing access to most of the features of the desktop application. Whether you're a student, a professional, or anyone who values a clear and organized approach to managing your ideas and notes, Logseq is an excellent choice for anyone looking to improve their productivity and streamline their workflow.
+## 👀 How to Use
 
-![logseq-demo](https://user-images.githubusercontent.com/25513724/221387376-4dc419c2-0d0a-460c-a920-2d211e78b456.gif)
+To start using MemoryAI, follow these simple steps:
 
-<a href="https://github.com/logseq/logseq/releases/latest/">
-        <img src="https://img.shields.io/badge/Download_Logseq-100000?style=for-the-badge&logo=flatpak&logoColor=white&labelColor=002b36&color=85c8c8"
-            align="right"
-            alt="Download Logseq"/></a>
+### Quick Start
 
-## 👀 How can I use it?
-
-To start using Logseq, follow these simple steps:
-
-1. [Download](https://github.com/logseq/logseq/releases/latest) the latest version of Logseq
-2. Install Logseq on your device and launch the application
-3. Start writing ✍️
-
-That's it! You can now enjoy the benefits of using Logseq to streamline your workflow, manage your projects, and stay on top of your goals. Have fun! 🎉
-
-**Linux users**: Use the automated installer script for the best experience:
-
+1. Clone this repository:
    ```bash
-   # Download and run the installer
-   curl -fsSL https://raw.githubusercontent.com/logseq/logseq/master/scripts/install-linux.sh | bash
-   
-   # Or install a specific version
-   curl -fsSL https://raw.githubusercontent.com/logseq/logseq/master/scripts/install-linux.sh | bash -s -- 0.10.14
-   
-   # For user-specific installation (no root required)
-   curl -fsSL https://raw.githubusercontent.com/logseq/logseq/master/scripts/install-linux.sh | bash -s -- --user
+   git clone https://github.com/larscherry/MemoryAI.git
+   cd MemoryAI
    ```
 
-## 📚 Learn more
+2. Install dependencies:
+   ```bash
+   yarn install
+   ```
 
-* Website: [logseq.com](https://logseq.com)
-* Documentation: [docs.logseq.com](https://docs.logseq.com)
-  * FAQ page: [Logseq Docs:  FAQ](https://docs.logseq.com/#/page/faq)
-* Blog: [blog.logseq.com](https://blog.logseq.com)
-  * Please visit our [About page](https://blog.logseq.com/about) for the latest updates.
-* Forum: [discuss.logseq.com](https://discuss.logseq.com) - Where we answer questions, discuss workflows, and share tips
-  * FAQ forum section: [Logseq Forum: FAQ](https://discuss.logseq.com/c/faq/6)
-* [Awesome Logseq](https://github.com/logseq/awesome-logseq) - Awesome Logseq extensions and resources created by the community <3
-* Twitter: [@Logseq](https://twitter.com/logseq)
-* Discord: [https://discord.com/invite/KpN4eHY](https://discord.com/invite/KpN4eHY)
-  * [中文 Discord](https://discord.gg/xYqcrXWymg)
+3. Run the development server:
+   ```bash
+   yarn app-watch
+   ```
 
-## 🫶 Support Logseq Development
+4. Open your browser to `http://localhost:3001`
 
-If you find Logseq useful and want to help us keep the project growing, please consider supporting our contributors on [Open Collective](https://opencollective.com/logseq). Your support shows our contributors that their efforts are appreciated and motivates them to continue their excellent work. Every contribution, no matter how small, helps us keep improving Logseq.
+5. Start writing and organizing your knowledge! ✍️
 
-## 💡 Feature requests
+That's it! You can now enjoy the benefits of using MemoryAI to streamline your workflow, manage your projects, and stay on top of your goals. Have fun! 🎉
 
-We value your input on improving Logseq and making it more useful for you. If you have any ideas or feature requests, please share them in the [Logseq Forum: Feature
-Requests](https://discuss.logseq.com/new-topic?category=feature-requests) section.
+## 🛠️ Development
 
-Your feedback helps us understand our users' needs and prioritize the features that matter most to you. We appreciate your time and effort in sharing your thoughts with us.
+### Prerequisites
 
-We appreciate your support, and we look forward to hearing your ideas!
+- Node.js (v16 or higher)
+- Yarn package manager
+- Java JDK (for ClojureScript compilation)
+
+### Setting Up Development Environment
+
+For detailed development setup instructions:
+- **macOS/Linux**: See [Develop MemoryAI](docs/develop-logseq.md)
+- **Windows**: See [Develop MemoryAI on Windows](docs/develop-logseq-on-windows.md)
+- **Mobile**: See [Mobile Development Guide](docs/develop-logseq-on-mobile.md)
+
+### Available Commands
+
+```bash
+# Start development server
+yarn app-watch
+
+# Run tests
+yarn test
+
+# Build for production
+yarn build
+
+# Clean build artifacts
+yarn clean
+```
+
+### Project Structure
+
+- `src/main/` - Core application code (ClojureScript)
+- `src/electron/` - Electron desktop app code
+- `packages/ui/` - UI components and styling
+- `resources/` - Static resources and assets
+- `static/` - Built assets served in development
+
+## 📚 Learn More
+
+* Website: [patternautomation.io/memory-ai](https://patternautomation.io/memory-ai)
+* Documentation: [patternautomation.io/memory-ai](https://patternautomation.io/memory-ai)
+* Support: [patternautomation.io/memory-ai](https://patternautomation.io/memory-ai)
+
+## 🤝 Contributing
+
+We welcome contributions from the community! To start contributing:
+
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+3. Make your changes
+4. Commit your changes (`git commit -m 'Add amazing feature'`)
+5. Push to the branch (`git push origin feature/amazing-feature`)
+6. Open a Pull Request
+
+For more details, see [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## 💡 Feature Requests
+
+Have an idea for improving MemoryAI? We'd love to hear it! Please open an issue on GitHub with the `enhancement` label.
 
 ## 🔌 Plugin API
 
-Logseq provides a plugin API that enables developers to create custom plugins and extend the functionality of Logseq. The plugin API documentation is available at [plugins-doc.logseq.com](https://plugins-doc.logseq.com/), where you can find everything needed to get started with plugin development.
+MemoryAI provides a plugin API that enables developers to create custom plugins and extend functionality. Check the documentation for details on plugin development.
 
-We value your feedback and suggestions on how to improve our documentation. Please do not hesitate to contact us with any comments or questions. Your input helps us to provide a better experience for our users and developers.
+## ✨ Technology Stack
 
-Thank you for using Logseq, and we look forward to seeing what you create with our plugin API!
+MemoryAI is built with modern, robust technologies:
 
-## 🌟 Contributing to Logseq
+* **[Clojure & ClojureScript](https://clojure.org/)** - A dynamic, functional programming language
+* **[DataScript](https://github.com/tonsky/datascript)** - Immutable database and Datalog query engine
+* **[Electron](https://www.electronjs.org/)** - Cross-platform desktop applications
+* **[React](https://reactjs.org/)** - UI component library
+* **[Tailwind CSS](https://tailwindcss.com/)** - Utility-first CSS framework
 
-To start contributing to Logseq, please read [CONTRIBUTING.md](CONTRIBUTING.md).
-There are ways to contribute [with code](https://github.com/logseq/logseq/blob/master/CONTRIBUTING.md#code-contributions) and [without code](https://github.com/logseq/logseq/blob/master/CONTRIBUTING.md#-how-can-i-help). We welcome all
-contributions, big or small, and we appreciate your time and effort in helping
-us improve Logseq. We look forward to your contributions 🚀
+## 📄 License
 
-### 🛠️ Setting Up a Development Environment
+MemoryAI is open source software licensed under the AGPL-3.0 license. See [LICENSE.md](LICENSE.md) for details.
 
-If you want to set up a development environment for the Logseq web or desktop app, please refer to the [Develop Logseq](docs/develop-logseq.md) guide for macOS/Linux users and the [Develop Logseq on Windows](docs/develop-logseq-on-windows.md) guide for Windows users.
+## 🙏 Acknowledgments
 
-In addition to these guides, you can also find other helpful resources in the [docs/](docs/) folder, such as the [Guide for Contributing to Translations](docs/contributing-to-translations.md), the [Docker Web App Guide](docs/docker-web-app-guide.md) and the [mobile development guide](docs/develop-logseq-on-mobile.md)
+MemoryAI is inspired by and builds upon ideas from:
+- **Roam Research** - Networked thought and bi-directional linking
+- **Org Mode** - Plain-text organization and productivity
+- **TiddlyWiki** - Non-linear personal web notebook
+- **Workflowy** - Nested list organization
 
-## ✨ Inspiration
+We're grateful to these projects and their communities for pioneering new ways of thinking about knowledge management.
 
-Logseq is inspired by several unique tools and projects, including [Roam Research](https://roamresearch.com/), [Org Mode](https://orgmode.org/), [TiddlyWiki](https://tiddlywiki.com/), [Workflowy](https://workflowy.com/), and [Cuekeeper](https://github.com/talex5/cuekeeper).
+## 🌟 Star History
 
-We owe a huge debt of gratitude to the developers and creators of these projects, and we hope that Logseq can continue to build on their innovative ideas and make them accessible to a broader audience.
+If you find MemoryAI useful, please consider giving it a star on GitHub! ⭐
 
-Thank you to all those who inspire us, and we look forward to seeing what the Logseq community will create with this tool!
-
-Logseq is also made possible by the following projects:
-
-* [Clojure & ClojureScript](https://clojure.org/) - A dynamic, functional, general-purpose programming language
-* [DataScript](https://github.com/tonsky/datascript) - An immutable database and Datalog query-engine for Clojure,
-ClojureScript and JS
-* [OCaml](https://ocaml.org/) & [Angstrom](https://github.com/inhabitedtype/angstrom), for the document parser [mldoc](https://github.com/logseq/mldoc)
-* [isomorphic-git](https://isomorphic-git.org/) - A pure JavaScript implementation of Git for NodeJS and web browsers
-* [SCI](https://github.com/borkdude/sci) - A Small Clojure Interpreter
-
-# 🙏 Thank You
-
-We want to express our sincere gratitude to our [Open Collective](https://opencollective.com/logseq) **sponsors**, **backers**, and **contributors**. Your support and contributions allow us to continue developing and improving Logseq. Thank you for being a part of our community and helping us make Logseq the best it can be!
-
-## 💎 Sponsors
+---
 
 <p align="center">
-    <a href="https://opencollective.com/logseq#sponsor"> [Become a sponsor]</a>
-</p>
-<p align="center">
-    <a href="https://opencollective.com/logseq" alt="Sponsors on Open Collective">
-        <img src="https://opencollective.com/logseq/tiers/sponsors.svg?avatarHeight=42&width=600"/></a>
+    Made with 💜 by the MemoryAI community
 </p>
 
-## 🌟 Contributors
-
 <p align="center">
-    <a href="https://github.com/logseq/logseq/graphs/contributors">
-        <img src="https://contrib.rocks/image?repo=logseq/logseq&max=300&columns=14" width="600"/></a>
+    <a href="https://patternautomation.io/memory-ai">Website</a> •
+    <a href="https://github.com/larscherry/MemoryAI/issues">Issues</a> •
+    <a href="https://github.com/larscherry/MemoryAI/discussions">Discussions</a>
 </p>
 
-<!-- JetBrains Logo -->
-<p align="center">
-    <a href="https://jetbrains.com" alt="JetBrains">
-        <img src="docs/assets/jetbrains.svg"/></a>
-</p>
-
-<!-- ProductHunt Review Button -->
-<p align="center">
-    <a href="https://www.producthunt.com/posts/logseq?utm_source=badge-review&utm_medium=badge&utm_souce=badge-logseq#discussion-body"
-    target="_blank"><img
-        src="https://api.producthunt.com/widgets/embed-image/v1/review.svg?post_id=298158&theme=dark"
-        align="center"
-        alt="Logseq - Your joyful, private digital garden | Product Hunt" style="width: 250px; height: 54px;"
-        width="250" height="54"/></a>
-</p>
